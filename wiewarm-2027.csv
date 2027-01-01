@@ -1,0 +1,564 @@
+datum;badid;bad;adresse1;adresse2;ort;plz;kanton;beckenid;becken;typ;temperatur
+2027-01-01 00:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.5
+2027-01-01 00:18:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.6
+2027-01-01 00:18:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.8
+2027-01-01 00:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.5
+2027-01-01 00:30:03;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 00:30:06;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.9
+2027-01-01 00:30:07;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;6.0
+2027-01-01 00:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;7.0
+2027-01-01 00:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.4
+2027-01-01 00:30:10;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;7.0
+2027-01-01 00:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.4
+2027-01-01 00:30:12;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.4
+2027-01-01 00:30:13;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.3
+2027-01-01 00:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.4
+2027-01-01 00:30:15;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.9
+2027-01-01 00:30:15;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 00:30:17;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.3
+2027-01-01 00:30:17;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.8
+2027-01-01 00:30:18;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.5
+2027-01-01 00:30:19;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 00:30:21;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.8
+2027-01-01 00:30:22;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.8
+2027-01-01 00:30:23;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 00:30:24;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.5
+2027-01-01 00:30:26;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.8
+2027-01-01 00:30:28;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 01:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.4
+2027-01-01 01:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.8
+2027-01-01 01:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;6.0
+2027-01-01 01:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.4
+2027-01-01 01:30:03;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;6.0
+2027-01-01 01:30:04;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 01:30:06;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;6.0
+2027-01-01 01:30:06;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.9
+2027-01-01 01:30:07;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.9
+2027-01-01 01:30:08;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.4
+2027-01-01 01:30:08;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.9
+2027-01-01 01:30:10;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.4
+2027-01-01 01:30:11;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.4
+2027-01-01 01:30:12;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.3
+2027-01-01 01:30:13;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.4
+2027-01-01 01:30:14;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.9
+2027-01-01 01:30:14;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 01:30:16;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.3
+2027-01-01 01:30:16;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.8
+2027-01-01 01:30:18;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 01:30:18;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 01:30:21;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.7
+2027-01-01 01:30:21;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.8
+2027-01-01 01:30:23;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 01:30:23;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 01:30:25;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.7
+2027-01-01 01:30:27;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 02:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.4
+2027-01-01 02:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.6
+2027-01-01 02:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.8
+2027-01-01 02:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.3
+2027-01-01 02:30:04;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.9
+2027-01-01 02:30:04;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 02:30:06;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.9
+2027-01-01 02:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.4
+2027-01-01 02:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.9
+2027-01-01 02:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.4
+2027-01-01 02:30:12;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.3
+2027-01-01 02:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.3
+2027-01-01 02:30:14;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.3
+2027-01-01 02:30:15;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.9
+2027-01-01 02:30:15;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 02:30:17;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.3
+2027-01-01 02:30:17;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.7
+2027-01-01 02:30:19;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 02:30:19;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 02:30:21;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.7
+2027-01-01 02:30:22;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.7
+2027-01-01 02:30:23;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 02:30:24;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 02:30:26;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.7
+2027-01-01 02:30:28;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 03:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.3
+2027-01-01 03:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.6
+2027-01-01 03:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 03:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.3
+2027-01-01 03:30:03;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 03:30:07;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.9
+2027-01-01 03:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.9
+2027-01-01 03:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.4
+2027-01-01 03:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.9
+2027-01-01 03:30:11;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.4
+2027-01-01 03:30:11;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.2
+2027-01-01 03:30:13;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.8
+2027-01-01 03:30:13;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.2
+2027-01-01 03:30:14;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.9
+2027-01-01 03:30:15;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.3
+2027-01-01 03:30:17;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 03:30:20;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.7
+2027-01-01 03:30:22;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 03:30:25;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.7
+2027-01-01 03:30:28;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 04:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.2
+2027-01-01 04:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 04:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.6
+2027-01-01 04:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.1
+2027-01-01 04:30:03;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 04:30:05;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.8
+2027-01-01 04:30:06;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.8
+2027-01-01 04:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.8
+2027-01-01 04:30:08;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.3
+2027-01-01 04:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.8
+2027-01-01 04:30:11;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.3
+2027-01-01 04:30:11;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.2
+2027-01-01 04:30:12;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.8
+2027-01-01 04:30:13;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.2
+2027-01-01 04:30:16;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.2
+2027-01-01 04:30:18;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 04:30:18;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.7
+2027-01-01 04:30:21;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.5
+2027-01-01 04:30:21;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.7
+2027-01-01 04:30:23;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.6
+2027-01-01 04:30:23;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.5
+2027-01-01 04:30:25;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 04:30:26;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.6
+2027-01-01 04:30:28;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 05:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.1
+2027-01-01 05:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 05:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.6
+2027-01-01 05:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.1
+2027-01-01 05:30:02;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 05:30:06;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.7
+2027-01-01 05:30:06;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.8
+2027-01-01 05:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.8
+2027-01-01 05:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.3
+2027-01-01 05:30:11;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.3
+2027-01-01 05:30:11;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.2
+2027-01-01 05:30:12;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.8
+2027-01-01 05:30:13;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.2
+2027-01-01 05:30:16;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.2
+2027-01-01 05:30:18;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 05:30:19;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.7
+2027-01-01 05:30:21;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 05:30:21;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.7
+2027-01-01 05:30:23;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.5
+2027-01-01 05:30:23;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 05:30:25;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 05:30:26;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.5
+2027-01-01 05:30:27;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 06:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.0
+2027-01-01 06:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.6
+2027-01-01 06:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 06:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.0
+2027-01-01 06:30:03;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 06:30:06;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.7
+2027-01-01 06:30:06;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.8
+2027-01-01 06:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.7
+2027-01-01 06:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.3
+2027-01-01 06:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.7
+2027-01-01 06:30:11;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.3
+2027-01-01 06:30:11;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.1
+2027-01-01 06:30:12;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.8
+2027-01-01 06:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.1
+2027-01-01 06:30:16;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.2
+2027-01-01 06:30:19;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.2
+2027-01-01 06:30:22;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 06:30:22;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.7
+2027-01-01 06:30:25;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 06:30:28;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.4
+2027-01-01 06:30:28;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 06:30:30;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 07:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;4.9
+2027-01-01 07:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 07:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.3
+2027-01-01 07:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;4.8
+2027-01-01 07:30:05;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 07:30:06;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.6
+2027-01-01 07:30:08;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.8
+2027-01-01 07:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.6
+2027-01-01 07:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.2
+2027-01-01 07:30:12;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;3.9
+2027-01-01 07:30:13;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.8
+2027-01-01 07:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;3.9
+2027-01-01 07:30:18;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 07:30:20;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 07:30:23;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 07:30:26;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.7
+2027-01-01 07:30:28;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.4
+2027-01-01 07:30:31;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 08:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;4.8
+2027-01-01 08:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.1
+2027-01-01 08:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 08:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;4.8
+2027-01-01 08:30:03;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 08:30:04;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.5
+2027-01-01 08:30:06;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.7
+2027-01-01 08:30:07;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.5
+2027-01-01 08:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.6
+2027-01-01 08:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.2
+2027-01-01 08:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.6
+2027-01-01 08:30:11;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.2
+2027-01-01 08:30:11;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;3.8
+2027-01-01 08:30:13;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;3.8
+2027-01-01 08:30:13;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 08:30:15;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.7
+2027-01-01 08:30:15;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 08:30:17;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 08:30:17;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 08:30:19;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 08:30:19;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 08:30:22;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.5
+2027-01-01 08:30:22;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 08:30:24;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 08:30:24;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 08:30:26;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.5
+2027-01-01 08:30:28;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 09:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;4.8
+2027-01-01 09:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 09:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.0
+2027-01-01 09:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;4.7
+2027-01-01 09:30:03;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 09:30:07;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.4
+2027-01-01 09:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.6
+2027-01-01 09:30:07;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.7
+2027-01-01 09:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 09:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.6
+2027-01-01 09:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 09:30:12;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;3.7
+2027-01-01 09:30:13;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.7
+2027-01-01 09:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;3.7
+2027-01-01 09:30:17;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 09:30:20;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.0
+2027-01-01 09:30:22;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 09:30:23;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 09:30:26;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.4
+2027-01-01 09:30:26;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 09:30:28;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 09:30:29;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.4
+2027-01-01 09:30:30;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 10:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;4.7
+2027-01-01 10:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 10:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.0
+2027-01-01 10:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;4.7
+2027-01-01 10:30:04;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.5
+2027-01-01 10:30:04;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 10:30:07;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.7
+2027-01-01 10:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.6
+2027-01-01 10:30:10;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 10:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 10:30:12;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;3.7
+2027-01-01 10:30:14;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 10:30:15;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;3.7
+2027-01-01 10:30:16;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.7
+2027-01-01 10:30:16;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.0
+2027-01-01 10:30:19;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 10:30:19;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 10:30:21;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.7
+2027-01-01 10:30:22;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.0
+2027-01-01 10:30:24;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.3
+2027-01-01 10:30:24;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 10:30:26;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.7
+2027-01-01 10:30:26;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 10:30:29;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.3
+2027-01-01 10:30:31;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 11:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;4.8
+2027-01-01 11:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 11:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.0
+2027-01-01 11:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;4.8
+2027-01-01 11:30:03;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 11:30:06;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.6
+2027-01-01 11:30:06;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.7
+2027-01-01 11:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.7
+2027-01-01 11:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 11:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.7
+2027-01-01 11:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 11:30:12;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;3.9
+2027-01-01 11:30:13;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.7
+2027-01-01 11:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;3.9
+2027-01-01 11:30:16;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 11:30:19;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 11:30:22;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 11:30:25;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.7
+2027-01-01 11:30:28;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.3
+2027-01-01 11:30:31;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 12:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;4.8
+2027-01-01 12:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.0
+2027-01-01 12:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 12:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.0
+2027-01-01 12:30:04;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.6
+2027-01-01 12:30:07;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.8
+2027-01-01 12:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.7
+2027-01-01 12:30:07;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.7
+2027-01-01 12:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 12:30:10;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.7
+2027-01-01 12:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 12:30:12;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.0
+2027-01-01 12:30:13;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.8
+2027-01-01 12:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.0
+2027-01-01 12:30:16;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.2
+2027-01-01 12:30:19;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.1
+2027-01-01 12:30:23;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 12:30:26;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.7
+2027-01-01 12:30:29;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.3
+2027-01-01 12:30:32;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 13:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.0
+2027-01-01 13:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 13:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.0
+2027-01-01 13:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.1
+2027-01-01 13:30:04;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.9
+2027-01-01 13:30:04;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 13:30:06;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.8
+2027-01-01 13:30:07;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.8
+2027-01-01 13:30:08;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 13:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.8
+2027-01-01 13:30:10;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.3
+2027-01-01 13:30:11;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.8
+2027-01-01 13:30:11;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 13:30:13;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.3
+2027-01-01 13:30:16;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.2
+2027-01-01 13:30:16;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.0
+2027-01-01 13:30:18;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.0
+2027-01-01 13:30:18;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 13:30:20;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.7
+2027-01-01 13:30:21;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 13:30:23;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.3
+2027-01-01 13:30:23;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.7
+2027-01-01 13:30:25;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 13:30:26;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.3
+2027-01-01 13:30:28;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.8
+2027-01-01 14:00:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.0
+2027-01-01 14:00:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 14:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.1
+2027-01-01 14:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.1
+2027-01-01 14:30:03;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 14:30:06;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.9
+2027-01-01 14:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.9
+2027-01-01 14:30:07;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.8
+2027-01-01 14:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 14:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.9
+2027-01-01 14:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 14:30:12;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.3
+2027-01-01 14:30:13;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.8
+2027-01-01 14:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.3
+2027-01-01 14:30:16;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.2
+2027-01-01 14:30:18;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;7.0
+2027-01-01 14:30:21;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 14:30:24;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 14:30:26;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.1
+2027-01-01 14:30:29;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 15:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.1
+2027-01-01 15:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 15:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.0
+2027-01-01 15:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.2
+2027-01-01 15:30:03;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.9
+2027-01-01 15:30:03;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 15:30:06;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.9
+2027-01-01 15:30:06;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.9
+2027-01-01 15:30:06;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.8
+2027-01-01 15:30:08;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 15:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.9
+2027-01-01 15:30:11;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 15:30:11;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.3
+2027-01-01 15:30:13;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.3
+2027-01-01 15:30:13;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.2
+2027-01-01 15:30:15;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.8
+2027-01-01 15:30:15;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.9
+2027-01-01 15:30:17;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.2
+2027-01-01 15:30:17;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 15:30:19;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.5
+2027-01-01 15:30:19;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.9
+2027-01-01 15:30:21;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.1
+2027-01-01 15:30:21;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 15:30:23;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.5
+2027-01-01 15:30:23;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 15:30:26;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.1
+2027-01-01 15:30:28;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 16:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.2
+2027-01-01 16:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.0
+2027-01-01 16:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 16:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.2
+2027-01-01 16:30:02;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 16:30:06;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.8
+2027-01-01 16:30:07;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;6.0
+2027-01-01 16:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;7.0
+2027-01-01 16:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 16:30:10;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;7.0
+2027-01-01 16:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 16:30:12;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.3
+2027-01-01 16:30:13;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.7
+2027-01-01 16:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.3
+2027-01-01 16:30:17;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 16:30:19;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.8
+2027-01-01 16:30:20;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 16:30:22;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 16:30:22;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 16:30:25;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.2
+2027-01-01 16:30:25;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 16:30:27;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.2
+2027-01-01 16:30:27;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 16:30:29;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 17:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.2
+2027-01-01 17:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.0
+2027-01-01 17:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 17:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.2
+2027-01-01 17:30:03;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 17:30:06;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.8
+2027-01-01 17:30:07;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;6.1
+2027-01-01 17:30:08;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.9
+2027-01-01 17:30:10;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 17:30:10;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.9
+2027-01-01 17:30:11;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.4
+2027-01-01 17:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 17:30:13;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.6
+2027-01-01 17:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.4
+2027-01-01 17:30:17;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.7
+2027-01-01 17:30:17;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 17:30:19;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 17:30:20;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.7
+2027-01-01 17:30:21;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 17:30:22;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 17:30:24;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.3
+2027-01-01 17:30:24;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 17:30:26;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 17:30:27;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.3
+2027-01-01 17:30:29;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 18:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.3
+2027-01-01 18:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.0
+2027-01-01 18:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 18:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.3
+2027-01-01 18:30:02;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 18:30:05;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.8
+2027-01-01 18:30:07;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;6.1
+2027-01-01 18:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.9
+2027-01-01 18:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 18:30:10;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.9
+2027-01-01 18:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.1
+2027-01-01 18:30:12;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.5
+2027-01-01 18:30:13;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.5
+2027-01-01 18:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.5
+2027-01-01 18:30:16;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 18:30:19;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.6
+2027-01-01 18:30:22;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.6
+2027-01-01 18:30:25;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.8
+2027-01-01 18:30:27;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.4
+2027-01-01 18:30:30;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 19:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.3
+2027-01-01 19:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.0
+2027-01-01 19:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 19:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.3
+2027-01-01 19:30:03;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;6.1
+2027-01-01 19:30:03;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 19:30:06;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;6.1
+2027-01-01 19:30:06;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.8
+2027-01-01 19:30:06;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.8
+2027-01-01 19:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.0
+2027-01-01 19:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.8
+2027-01-01 19:30:11;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.0
+2027-01-01 19:30:11;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.6
+2027-01-01 19:30:13;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.6
+2027-01-01 19:30:13;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 19:30:15;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.5
+2027-01-01 19:30:15;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.6
+2027-01-01 19:30:17;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 19:30:17;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.5
+2027-01-01 19:30:19;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 19:30:19;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.6
+2027-01-01 19:30:22;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.2
+2027-01-01 19:30:22;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.5
+2027-01-01 19:30:24;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.6
+2027-01-01 19:30:24;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 19:30:26;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.2
+2027-01-01 19:30:28;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 20:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.3
+2027-01-01 20:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.2
+2027-01-01 20:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 20:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.3
+2027-01-01 20:30:03;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 20:30:04;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;6.1
+2027-01-01 20:30:08;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;6.1
+2027-01-01 20:30:08;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.8
+2027-01-01 20:30:08;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.8
+2027-01-01 20:30:11;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.0
+2027-01-01 20:30:11;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.8
+2027-01-01 20:30:13;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.0
+2027-01-01 20:30:13;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.7
+2027-01-01 20:30:15;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.7
+2027-01-01 20:30:15;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 20:30:17;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.5
+2027-01-01 20:30:17;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.5
+2027-01-01 20:30:19;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 20:30:19;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.5
+2027-01-01 20:30:21;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.5
+2027-01-01 20:30:21;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.5
+2027-01-01 20:30:23;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.0
+2027-01-01 20:30:23;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.5
+2027-01-01 20:30:25;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.5
+2027-01-01 20:30:26;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 20:30:28;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.0
+2027-01-01 20:30:29;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 21:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.4
+2027-01-01 21:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.1
+2027-01-01 21:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 21:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.4
+2027-01-01 21:30:05;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 21:30:06;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;6.1
+2027-01-01 21:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.7
+2027-01-01 21:30:08;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.7
+2027-01-01 21:30:09;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.0
+2027-01-01 21:30:09;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.7
+2027-01-01 21:30:11;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.7
+2027-01-01 21:30:12;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.5
+2027-01-01 21:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.0
+2027-01-01 21:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.7
+2027-01-01 21:30:14;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 21:30:16;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 21:30:16;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.5
+2027-01-01 21:30:18;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.5
+2027-01-01 21:30:18;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.5
+2027-01-01 21:30:20;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.5
+2027-01-01 21:30:21;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.5
+2027-01-01 21:30:22;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.0
+2027-01-01 21:30:22;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.5
+2027-01-01 21:30:24;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 21:30:25;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.0
+2027-01-01 21:30:26;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.7
+2027-01-01 22:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.4
+2027-01-01 22:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 22:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.0
+2027-01-01 22:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.4
+2027-01-01 22:30:02;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 22:30:05;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.7
+2027-01-01 22:30:07;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;6.1
+2027-01-01 22:30:10;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.0
+2027-01-01 22:30:10;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.7
+2027-01-01 22:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;7.0
+2027-01-01 22:30:12;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.7
+2027-01-01 22:30:13;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.5
+2027-01-01 22:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.7
+2027-01-01 22:30:16;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 22:30:19;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.4
+2027-01-01 22:30:21;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.5
+2027-01-01 22:30:22;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.3
+2027-01-01 22:30:24;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.3
+2027-01-01 22:30:28;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.2
+2027-01-01 22:30:28;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.6
+2027-01-01 22:30:30;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.6
+2027-01-01 23:00:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.3
+2027-01-01 23:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;23;Strandbad Thun (See);See;5.0
+2027-01-01 23:20:00;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;22;Strandbad Thun (50m);Freibad;7.2
+2027-01-01 23:30:00;240;Mülibach;Altstadt;;Burgdorf;3400;BE;515;Mülibach;Fluss;5.3
+2027-01-01 23:30:05;14;Zürichsee;;;Zürich;8000;ZH;43;Tiefenbrunnen;See;7.5
+2027-01-01 23:30:06;126;Gürbe;;;Belp;3174;BE;290;Gürbe;Fluss;5.9
+2027-01-01 23:30:07;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.6
+2027-01-01 23:30:08;14;Zürichsee;;;Zürich;8000;ZH;44;Mythenquai;See;6.7
+2027-01-01 23:30:10;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;6.9
+2027-01-01 23:30:10;17;Stadt Bern;;;Bern;3000;BE;52;Aare Marzili;Fluss;6.6
+2027-01-01 23:30:12;44;Aare;;;Brugg;5200;AG;129;Aare;Fluss;6.9
+2027-01-01 23:30:12;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.2
+2027-01-01 23:30:13;124;Aare;;;Hagneck;2575;BE;288;Aare;Fluss;6.4
+2027-01-01 23:30:14;43;Emme;;;Emmenmatt;3543;BE;128;Emme;Fluss;4.2
+2027-01-01 23:30:16;47;Reuss;;;Luzern;6000;LU;132;Reuss;Fluss;7.1
+2027-01-01 23:30:19;48;Reuss;;;Mellingen;5507;AG;133;Reuss;Fluss;6.4
+2027-01-01 23:30:21;50;Rhein;;;Rheinfelden;4310;AG;135;Rhein;Fluss;7.5
+2027-01-01 23:30:25;125;Inn;;;S-chanf;7525;GR;289;Inn;Fluss;2.5
+2027-01-01 23:30:28;7;Badebetriebe Thun;Strandbad Thun;Strandbadweg 10;Thun;3604;BE;98;Flussbad Schwäbis (Aare);Fluss;7.3
+2027-01-01 23:30:28;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.6
+2027-01-01 23:30:30;49;Rhein;;;Basel;4053;BS;134;Rhein;Fluss;7.6
